@@ -1,6 +1,7 @@
 ## Código
 
-```public static boolean esApto(Persona persona) { 
+```java
+public static boolean esApto(Persona persona) { 
 
         if (!persona.esMayorEdad()) { 
 
@@ -23,7 +24,7 @@
         return true; 
 
    } 
-
+```
 ## Conjunto de valores de prueba
 
 ![image](https://github.com/user-attachments/assets/da8b1ddf-f5e6-441f-897d-961b709c0cae)
