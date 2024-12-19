@@ -1,6 +1,6 @@
 ## Código
 
-public static boolean esApto(Persona persona) { 
+```public static boolean esApto(Persona persona) { 
 
         if (!persona.esMayorEdad()) { 
 
