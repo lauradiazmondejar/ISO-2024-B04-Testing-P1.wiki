@@ -1,3 +1,29 @@
+## Código
+
+public static boolean esApto(Persona persona) { 
+
+        if (!persona.esMayorEdad()) { 
+
+            throw new IllegalArgumentException("No es mayor de edad"); 
+
+        } 
+
+        if (!persona.esEuropeo()) { 
+
+            throw new IllegalArgumentException("No es europeo"); 
+
+        } 
+
+        if (!persona.puedeHacerDoctorado()) { 
+
+            throw new IllegalArgumentException("No puede hacer doctorado"); 
+
+        } 
+
+        return true; 
+
+   } 
+
 ## Conjunto de valores de prueba
 
 ![image](https://github.com/user-attachments/assets/da8b1ddf-f5e6-441f-897d-961b709c0cae)
