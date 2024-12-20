@@ -89,5 +89,5 @@ Test completo de aptitud
 public void testEsAptoCasoValido() {
     assertEquals(true, Principal.esApto(personaValida)); // Persona cumple todos los requisitos
 }
-
+```
 ## 4. Problemas encontrados y soluciones
