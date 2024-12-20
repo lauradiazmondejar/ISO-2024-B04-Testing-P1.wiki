@@ -45,51 +45,51 @@ Aquí está un ejemplo de test para evaluar una decisión basada en los criterio
 
 java
 
-@Test
-public void testPrincipal1Decision() {
-    assertEquals(true, Principal.esApto(aDecision1));
-    assertNotEquals("Resultado de esApto: true", Principal.esApto(bDecision1));
-}
+`@Test`
+`public void testPrincipal1Decision() {`
+    `assertEquals(true, Principal.esApto(aDecision1));`
+    `assertNotEquals("Resultado de esApto: true", Principal.esApto(bDecision1));`
+`}`
 
 Cobertura de los tests
 Se implementaron los siguientes tests para cubrir las principales decisiones y verificar comportamientos específicos:
 
 Test para mayoría de edad
 
-@Test
-public void testEsMayorEdad() {
-    assertTrue(personaValida.esMayorEdad()); // Persona mayor de edad
-    assertFalse(personaMenorEdad.esMayorEdad()); // Persona menor de edad
-}
+`@Test`
+`public void testEsMayorEdad() {`
+    `assertTrue(personaValida.esMayorEdad()); // Persona mayor de edad`
+    `assertFalse(personaMenorEdad.esMayorEdad()); // Persona menor de edad`
+`}`
 
 Test para nacionalidad europea
 
-@Test
-public void testEsEuropeo() {
-    assertTrue(personaValida.esEuropeo()); // Persona con nacionalidad europea
-    assertFalse(personaNoEuropea.esEuropeo()); // Persona sin nacionalidad europea
-}
+`@Test`
+`public void testEsEuropeo() {`
+    `assertTrue(personaValida.esEuropeo()); // Persona con nacionalidad europea`
+    `assertFalse(personaNoEuropea.esEuropeo()); // Persona sin nacionalidad europea`
+`}`
 
 Test para titulación válida
 
-@Test
-public void testPuedeHacerDoctoradoValido() {
-    assertEquals(true, personaValida.puedeHacerDoctorado()); // Persona con titulaciones necesarias
-}
+`@Test`
+`public void testPuedeHacerDoctoradoValido() {`
+    `assertEquals(true, personaValida.puedeHacerDoctorado()); // Persona con titulaciones necesarias`
+`}`
 
 Test para titulación insuficiente
 
-@Test
-public void testPuedeHacerDoctoradoSinTitulacion() {
-    assertEquals(false, personaSinTitulacion.puedeHacerDoctorado()); // Persona sin titulaciones necesarias
-}
+`@Test`
+`public void testPuedeHacerDoctoradoSinTitulacion() {`
+    `assertEquals(false, personaSinTitulacion.puedeHacerDoctorado()); // Persona sin titulaciones necesarias`
+`}`
 
 Test completo de aptitud
 
-@Test
-public void testEsAptoCasoValido() {
-    assertEquals(true, Principal.esApto(personaValida)); // Persona cumple todos los requisitos
-}
+`@Test`
+`public void testEsAptoCasoValido() {`
+    `assertEquals(true, Principal.esApto(personaValida)); // Persona cumple todos los requisitos`
+`}`
 
 
 # 4. Problemas encontrados y soluciones
