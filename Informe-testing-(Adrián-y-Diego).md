@@ -56,11 +56,11 @@ Se implementaron los siguientes tests para cubrir las principales decisiones y v
 
 Test para mayoría de edad
 
-`@Test`
-`public void testEsMayorEdad() {`
-    `assertTrue(personaValida.esMayorEdad()); // Persona mayor de edad`
-    `assertFalse(personaMenorEdad.esMayorEdad()); // Persona menor de edad`
-`}`
+```@Test
+  public void testEsMayorEdad() {
+    assertTrue(personaValida.esMayorEdad()); // Persona mayor de edad
+    assertFalse(personaMenorEdad.esMayorEdad()); // Persona menor de edad
+}```
 
 Test para nacionalidad europea
 
