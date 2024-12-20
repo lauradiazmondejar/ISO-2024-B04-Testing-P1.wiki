@@ -48,7 +48,7 @@ Aquí está un ejemplo de test para evaluar una decisión basada en los criterio
 public void testPrincipal1Decision() {
     assertEquals(true, Principal.esApto(aDecision1));
     assertNotEquals("Resultado de esApto: true", Principal.esApto(bDecision1));
-} ```
+} 
 
 Cobertura de los tests
 Se implementaron los siguientes tests para cubrir las principales decisiones y verificar comportamientos específicos:
