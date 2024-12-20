@@ -4,6 +4,20 @@ Una vez comentados estos aspectos pasaremos a comentar punto a punto lo menciona
 
 # 1. Casos de prueba seleccionados
 
+Probaremos todas las combinaciones posibles para el método esApto, ya que es el que encapsula la lógica para determinar el producto financiero recomendado. Es por ello por lo que generaremos test para comprobar que el método se comporta como esperamos. También comprobaremos el caso en el que no existe ninguna recomendación posible para una instancia Cliente.
+
+` public static boolean esApto(Persona persona){
+	        if (!persona.esMayorEdad()) {
+	            
+	        }
+	        if (!persona.esEuropeo()) {
+	            
+	        }
+	        if (!persona.puedeHacerDoctorado()) {
+	          
+	        }
+	        return true;
+	   }`
 # 2. Definición de los valores de prueba
 
 # 3. Estrategia seguida
