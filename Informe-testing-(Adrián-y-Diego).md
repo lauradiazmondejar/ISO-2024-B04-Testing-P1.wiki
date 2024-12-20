@@ -43,13 +43,12 @@ Ejemplo de test para una decisión
 
 Aquí está un ejemplo de test para evaluar una decisión basada en los criterios de aptitud:
 
-java
+``` java
 
-```@Test
 public void testPrincipal1Decision() {
     assertEquals(true, Principal.esApto(aDecision1));
     assertNotEquals("Resultado de esApto: true", Principal.esApto(bDecision1));
-}
+} ```
 
 Cobertura de los tests
 Se implementaron los siguientes tests para cubrir las principales decisiones y verificar comportamientos específicos:
@@ -89,7 +88,7 @@ Test completo de aptitud
 @Test
 public void testEsAptoCasoValido() {
     assertEquals(true, Principal.esApto(personaValida)); // Persona cumple todos los requisitos
-}```
+}
 
 
 # 4. Problemas encontrados y soluciones
