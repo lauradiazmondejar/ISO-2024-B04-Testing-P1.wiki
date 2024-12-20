@@ -1,5 +1,6 @@
 Realizado por Diego González Pérez-Serrano, Adrián Caballero Camacho
 A continuación, adjuntaremos los informes con los resultados de Surefire y JaCoCo:
+El archivo index.html al clonar el repositorio se podrá ver.
 
 SUREFIRE:
 ![image](https://github.com/user-attachments/assets/9de0fc0f-4cc0-4a3f-8885-48e32cc38773)
